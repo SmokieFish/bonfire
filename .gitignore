@@ -1,0 +1,7 @@
+# 编译产物：运行 source/build.ps1 生成
+*.exe
+*.pdb
+# 本机预览图，仓库里用 docs/preview.png
+/预览*.png
+# 篝火自己的数据，绝不能提交
+.bonfire/
