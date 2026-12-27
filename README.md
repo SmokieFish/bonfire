@@ -68,3 +68,7 @@ powershell -ExecutionPolicy Bypass -File source\build.ps1 -Test -Out "$env:TEMP\
 | `Souls.cs`、`Ui.cs`、`Theme.xaml` | 界面：石纹、边框、篝火都是代码画的，没有图片素材 |
 
 界面是致敬《黑暗之魂》的个人作品，与 FromSoftware、万代南梦宫无关，没有使用游戏素材。
+
+## 许可证
+
+[MIT](LICENSE)。可以自由使用、修改和再发布，保留署名和许可证声明即可。
